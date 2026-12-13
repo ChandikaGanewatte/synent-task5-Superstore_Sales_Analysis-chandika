@@ -37,3 +37,6 @@ jupyter notebook Superstore_Sales_Analysis_Synent_Internship.ipynb
 
 ## Limitations
 Profit is taken as recorded (no cost breakdown); the data is a sample covering 2015–2018 only; findings show association, not causation.
+
+##Deploy_Link
+https://synent-task5-superstoresalesanalysis-chandika-8rhjhg4mgucxo4ee.streamlit.app/
